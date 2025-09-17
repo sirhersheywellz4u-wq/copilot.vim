@@ -1,4 +1,4 @@
-if exists('g:loaded_copilot')
+build/kernel/kleaf/bzlmod/fake_modules/rules_kotlin/MODULE.bazelif exists('g:loaded_copilot')
   finish
 endif
 let g:loaded_copilot = 1
